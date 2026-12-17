@@ -8,7 +8,7 @@ Modern engineering teams can generate code and deploy AI agents quickly—the re
 ## Lab Architecture
 - **Application Stack:** Python Backend + JavaScript (Vite + Node) Frontend
 - **Telemetry & SIEM:** OpenTelemetry Collector → Splunk Enterprise Security (ES) + Grafana OSS
-- **Host / VM Environment:** Fedora Linux Host + Ubuntu 24.04 Lab VM
+- **Host / VM Environment:** Fedora Linux Host + Ubuntu 26.04 Lab VM
 
 ---
 
